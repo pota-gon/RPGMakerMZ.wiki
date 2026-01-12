@@ -36,7 +36,7 @@ UIプラグイン
     <th>説明</th>
   </tr>
   <tr>
-    <td></td>
+    <td><img src="https://raw.githubusercontent.com/wiki/pota-gon/RPGMakerMZ/images/Thumbnail/EquipWindows.png" width=360px></td>
     <td><strong>習得スキル表示装備画面 Ver1.0.1(2025/1/8)</strong><br><br>装備画面に習得スキルなどを表示できるようにします<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/4_UI/EquipUI/EquipWindows.js">ダウンロード(EquipWindows.js)</a></td>
   </tr>
 </table>

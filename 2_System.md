@@ -139,11 +139,11 @@
     <td><strong>名前データベース Ver1.0.2(2026/1/10)</strong><br><br>データベースの様々な項目を、IDではなく「名前」で指定できるようにします<br>これにより、データベースの項目を並び替えたり、追加・削除したりしても<br>設定をやり直す手間が省けます<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/2_System/Name/NameDatabase.js">ダウンロード(NameDatabase.js)</a></td>
   </tr>
   <tr>
-    <td></td>
+    <td><img src="https://raw.githubusercontent.com/wiki/pota-gon/RPGMakerMZ/images/Thumbnail/NameGetItem.png" width=360px></td>
     <td><strong>名前アイテム入手 Ver2.0.3(2025/10/2)</strong><br><br>名前からアイテムを入手するプラグインコマンドを提供します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/2_System/Name/NameGetItem.js">ダウンロード(NameGetItem.js)</a></td>
   </tr>
   <tr>
-    <td></td>
+    <td><img src="https://raw.githubusercontent.com/wiki/pota-gon/RPGMakerMZ/images/Thumbnail/NameShop.png" width=360px></td>
     <td><strong>名前ショップ Ver1.3.8(2025/1/18)</strong><br><br>名前を指定してショップの処理を呼び出します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/2_System/Name/NameShop.js">ダウンロード(NameShop.js)</a></td>
   </tr>
   <tr>

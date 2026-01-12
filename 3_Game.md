@@ -249,11 +249,11 @@
   </tr>
   <tr>
     <td></td>
-    <td><strong>プレスキル Ver1.0.1(2026/1/12)</strong><br><br>スキル使用前に複数の準備スキルを発動する機能を提供します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Skill/Extend/PreSkills.js">ダウンロード(PreSkills.js)</a></td>
+    <td><strong>プレスキル Ver1.0.2(2026/1/12)</strong><br><br>スキル使用前に複数の準備スキルを発動する機能を提供します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Skill/Extend/PreSkills.js">ダウンロード(PreSkills.js)</a></td>
   </tr>
   <tr>
     <td></td>
-    <td><strong>サブスキル Ver1.0.1(2026/1/12)</strong><br><br>スキル使用後に追加で複数のスキルを発動する機能を提供します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Skill/Extend/SubSkills.js">ダウンロード(SubSkills.js)</a></td>
+    <td><strong>サブスキル Ver1.0.2(2026/1/12)</strong><br><br>スキル使用後に追加で複数のスキルを発動する機能を提供します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Skill/Extend/SubSkills.js">ダウンロード(SubSkills.js)</a></td>
   </tr>
 </table>
 

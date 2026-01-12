@@ -23,7 +23,7 @@
     <td><strong>デバッグ用のプラグイン Ver1.5.1(2025/8/6)</strong><br><br>開発中に便利な機能を追加します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/1_Core/Debug/Debug.js">ダウンロード(Debug.js)</a></td>
   </tr>
   <tr>
-    <td></td>
+    <td><img src="https://raw.githubusercontent.com/wiki/pota-gon/RPGMakerMZ/images/Thumbnail/PluginCount.png" width=360px></td>
     <td><strong>プラグイン数カウント Ver1.0.3(2025/1/18)</strong><br><br>プラグインの総数とONになっているプラグイン数を表示します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/1_Core/Debug/PluginCount.js">ダウンロード(PluginCount.js)</a></td>
   </tr>
 </table>

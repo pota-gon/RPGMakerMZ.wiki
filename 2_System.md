@@ -159,7 +159,7 @@
     <th>説明</th>
   </tr>
   <tr>
-    <td></td>
+    <td><img src="https://raw.githubusercontent.com/wiki/pota-gon/RPGMakerMZ/images/Thumbnail/PartyFloorDamage.png" width=360px></td>
     <td><strong>パーティー床ダメージ率 Ver1.0.3(2025/1/18)</strong><br><br>特徴の特殊能力値: 床ダメージ率 のパーティー能力版を追加します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/2_System/Party/PartyFloorDamage.js">ダウンロード(PartyFloorDamage.js)</a></td>
   </tr>
   <tr>

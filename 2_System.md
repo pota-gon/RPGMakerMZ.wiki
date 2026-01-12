@@ -199,7 +199,7 @@
     <th>説明</th>
   </tr>
   <tr>
-    <td></td>
+    <td><img src="https://raw.githubusercontent.com/wiki/pota-gon/RPGMakerMZ/images/Thumbnail/CurrencyUnit.png" width=360px></td>
     <td><strong>通貨単位切り替え Ver1.3.7(2023/9/11)</strong><br><br>2つの通貨単位をプラグインコマンドで切り替えます<br>プラグインコマンドで 通貨切り替え を行った場合に通貨単位が切り替わります<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/2_System/Shop/CurrencyUnit.js">ダウンロード(CurrencyUnit.js)</a></td>
   </tr>
   <tr>

@@ -65,7 +65,9 @@ class UpdateWiki
     'MenuUI' => 'メニューUI',
     'OptionUI' => 'オプションUI',
     'ShopUI' => 'ショップUI',
-    'TitleUI' => 'タイトルUI'
+    'TitleUI' => 'タイトルUI',
+    'Add' => '効果',
+    'Extend' => '拡張'
   }
 
   # 説明

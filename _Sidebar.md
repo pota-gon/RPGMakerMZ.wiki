@@ -32,6 +32,8 @@
       * [[GenerateWorld]]
     * [スキル (Skill)](3_Game#スキル-skill)
       * [[SkillCost]]
+      * [効果 (Add)](3_Game#効果-add)
+      * [拡張 (Extend)](3_Game#拡張-extend)
     * [ステート (State)](3_Game#ステート-state)
   * [UI (4_UI)](4_UI)
     * [戦闘UI (BattleUI)](4_UI#戦闘UI-battleui)

@@ -212,7 +212,7 @@
     <td><strong>スキルコスト Ver1.0.0(2025/10/19)</strong><br><br>スキルやアイテムに様々なコスト消費機能を追加するプラグインです。<br>HP、MP、TP、所持金、アイテムなど多様なコストを設定できます。<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Skill/SkillCost.js">ダウンロード(SkillCost.js)</a> | <a href="SkillCost">マニュアル</a></td>
   </tr>
   <tr>
-    <td></td>
+    <td><img src="https://raw.githubusercontent.com/wiki/pota-gon/RPGMakerMZ/images/Thumbnail/SummonBattler.png" width=360px></td>
     <td><strong>アクター・敵キャラ召喚 Ver1.0.2(2026/1/12)</strong><br><br>アクターと敵キャラを戦闘中に召喚できる機能を追加します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Skill/SummonBattler.js">ダウンロード(SummonBattler.js)</a></td>
   </tr>
 </table>

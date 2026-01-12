@@ -87,19 +87,19 @@
     <th>説明</th>
   </tr>
   <tr>
-    <td></td>
+    <td><img src="https://raw.githubusercontent.com/wiki/pota-gon/RPGMakerMZ/images/Thumbnail/BattleMembers.png" width=360px></td>
     <td><strong>バトルメンバーの最大数変更 Ver2.0.3(2025/1/20)</strong><br><br>バトルメンバーの最大数を変更します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/2_System/Max/BattleMembers.js">ダウンロード(BattleMembers.js)</a></td>
   </tr>
   <tr>
-    <td></td>
+    <td><img src="https://raw.githubusercontent.com/wiki/pota-gon/RPGMakerMZ/images/Thumbnail/MaxGold.png" width=360px></td>
     <td><strong>所持金の最大数変更 Ver1.3.4(2022/4/1)</strong><br><br>所持金の最大数をパラメータで指定した値に変更します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/2_System/Max/MaxGold.js">ダウンロード(MaxGold.js)</a></td>
   </tr>
   <tr>
-    <td></td>
+    <td><img src="https://raw.githubusercontent.com/wiki/pota-gon/RPGMakerMZ/images/Thumbnail/MaxItem.png" width=360px></td>
     <td><strong>アイテムの最大所持数変更 Ver1.6.8(2023/12/9)</strong><br><br>アイテムの最大所持数を変更します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/2_System/Max/MaxItem.js">ダウンロード(MaxItem.js)</a></td>
   </tr>
   <tr>
-    <td></td>
+    <td><img src="https://raw.githubusercontent.com/wiki/pota-gon/RPGMakerMZ/images/Thumbnail/MaxLevel.png" width=360px></td>
     <td><strong>レベル上限突破 Ver1.0.0(2025/10/19)</strong><br><br>レベルの上限を変更します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/2_System/Max/MaxLevel.js">ダウンロード(MaxLevel.js)</a></td>
   </tr>
   <tr>

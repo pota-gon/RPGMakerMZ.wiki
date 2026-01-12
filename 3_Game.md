@@ -37,7 +37,7 @@
   </tr>
   <tr>
     <td></td>
-    <td><strong>スキル実行回数記憶 Ver1.0.0(2025/10/4)</strong><br><br>スキルの実行回数を変数に記録できるようにします<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Battle/Card/PlayRememberSkill.js">ダウンロード(PlayRememberSkill.js)</a></td>
+    <td><strong>スキル実行回数記憶 Ver1.0.1(2026/1/12)</strong><br><br>スキルの実行回数を変数に記録できるようにします<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Battle/Card/PlayRememberSkill.js">ダウンロード(PlayRememberSkill.js)</a></td>
   </tr>
   <tr>
     <td></td>
@@ -225,7 +225,7 @@
   </tr>
   <tr>
     <td></td>
-    <td><strong>プレスキル Ver1.0.0(2026/1/12)</strong><br><br>スキル使用前に複数の準備スキルを発動する機能を提供します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Skill/PreSkills.js">ダウンロード(PreSkills.js)</a></td>
+    <td><strong>プレスキル Ver1.0.1(2026/1/12)</strong><br><br>スキル使用前に複数の準備スキルを発動する機能を提供します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Skill/PreSkills.js">ダウンロード(PreSkills.js)</a></td>
   </tr>
   <tr>
     <td></td>
@@ -233,7 +233,7 @@
   </tr>
   <tr>
     <td></td>
-    <td><strong>サブスキル Ver1.0.0(2026/1/12)</strong><br><br>スキル使用後に追加で複数のスキルを発動する機能を提供します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Skill/SubSkills.js">ダウンロード(SubSkills.js)</a></td>
+    <td><strong>サブスキル Ver1.0.1(2026/1/12)</strong><br><br>スキル使用後に追加で複数のスキルを発動する機能を提供します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Skill/SubSkills.js">ダウンロード(SubSkills.js)</a></td>
   </tr>
   <tr>
     <td></td>

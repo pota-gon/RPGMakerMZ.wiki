@@ -131,7 +131,7 @@ class UpdateWiki
         sharp = '#' * (base_sharp + depth)
         second_dir = File.basename(dir_path)
 
-        lines << "#{sharp} #{SUB_DIR_NAME[second_dir] || SUB_DIR_NAME[second_dir.capitalize]} - #{second_dir}"
+        lines << "#{sharp} #{SUB_DIR_NAME[second_dir] || SUB_DIR_NAME[second_dir.capitalize]}-#{second_dir}"
 
         files = Dir.glob(File.join(dir_path, '*.js')).sort
         if files.any?

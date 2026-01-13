@@ -12,7 +12,7 @@
   </tr>
 </table>
 
-## デバッグ - Debug
+## デバッグ-Debug
 <table>
   <tr>
     <th>サムネイル</th>
@@ -28,7 +28,7 @@
   </tr>
 </table>
 
-## ゲーム開始 - Start
+## ゲーム開始-Start
 <table>
   <tr>
     <th>サムネイル</th>

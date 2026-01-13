@@ -326,7 +326,7 @@ https://opensource.org/licenses/mit-license.php
     # [デバッグ (Debug)](1_Core#デバッグ-debug)
     # "[#{dir_name} (#{dir})](#{first_dir}##{dir_name}-#{dir.downcase})"
 
-    "[#{dir_name} (#{dir})](#{first_dir}-#{dir})"
+    "[#{dir_name} (#{dir})](#{first_dir}##{dir.downcase})"
   end
 
   def create_table_link

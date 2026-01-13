@@ -24,7 +24,7 @@
   </tr>
 </table>
 
-## BGM-Bgm
+## Bgm
 <table>
   <tr>
     <th>サムネイル</th>
@@ -40,7 +40,7 @@
   </tr>
 </table>
 
-## 制御文字-Ex
+## Ex
 <table>
   <tr>
     <th>サムネイル</th>
@@ -64,7 +64,7 @@
   </tr>
 </table>
 
-## キー入力-Key
+## Key
 <table>
   <tr>
     <th>サムネイル</th>
@@ -80,7 +80,7 @@
   </tr>
 </table>
 
-## 最大値変更-Max
+## Max
 <table>
   <tr>
     <th>サムネイル</th>
@@ -116,7 +116,7 @@
   </tr>
 </table>
 
-## 名前-Name
+## Name
 <table>
   <tr>
     <th>サムネイル</th>
@@ -152,7 +152,7 @@
   </tr>
 </table>
 
-## パーティー-Party
+## Party
 <table>
   <tr>
     <th>サムネイル</th>
@@ -168,7 +168,7 @@
   </tr>
 </table>
 
-## セーブ-Save
+## Save
 <table>
   <tr>
     <th>サムネイル</th>
@@ -192,7 +192,7 @@
   </tr>
 </table>
 
-## ショップ-Shop
+## Shop
 <table>
   <tr>
     <th>サムネイル</th>
@@ -216,7 +216,7 @@
   </tr>
 </table>
 
-## スイッチ-Switch
+## Switch
 <table>
   <tr>
     <th>サムネイル</th>

@@ -1,7 +1,7 @@
 # ゲーム (3_Game)
 ゲームプラグイン
  
-## 戦闘-Battle
+## Battle
 <table>
   <tr>
     <th>サムネイル</th>
@@ -21,7 +21,7 @@
   </tr>
 </table>
 
-### カード-Card
+### Card
 <table>
   <tr>
     <th>サムネイル</th>
@@ -45,7 +45,7 @@
   </tr>
 </table>
 
-### 敵-Enemy
+### Enemy
 <table>
   <tr>
     <th>サムネイル</th>
@@ -65,7 +65,7 @@
   </tr>
 </table>
 
-### 経験値-Exp
+### Exp
 <table>
   <tr>
     <th>サムネイル</th>
@@ -81,7 +81,7 @@
   </tr>
 </table>
 
-### 敵グループ-Troop
+### Troop
 <table>
   <tr>
     <th>サムネイル</th>
@@ -97,7 +97,7 @@
   </tr>
 </table>
 
-## 装備-Equip
+## Equip
 <table>
   <tr>
     <th>サムネイル</th>
@@ -117,7 +117,7 @@
   </tr>
 </table>
 
-### アクター-Actor
+### Actor
 <table>
   <tr>
     <th>サムネイル</th>
@@ -137,7 +137,7 @@
   </tr>
 </table>
 
-### 職業-Class
+### Class
 <table>
   <tr>
     <th>サムネイル</th>
@@ -153,7 +153,7 @@
   </tr>
 </table>
 
-### 最強装備-Optimize
+### Optimize
 <table>
   <tr>
     <th>サムネイル</th>
@@ -165,7 +165,7 @@
   </tr>
 </table>
 
-## アイテム-Item
+## Item
 <table>
   <tr>
     <th>サムネイル</th>
@@ -181,7 +181,7 @@
   </tr>
 </table>
 
-## マップ-Map
+## Map
 <table>
   <tr>
     <th>サムネイル</th>
@@ -201,7 +201,7 @@
   </tr>
 </table>
 
-## スキル-Skill
+## Skill
 <table>
   <tr>
     <th>サムネイル</th>
@@ -217,7 +217,7 @@
   </tr>
 </table>
 
-### 効果-Add
+### Add
 <table>
   <tr>
     <th>サムネイル</th>
@@ -237,7 +237,7 @@
   </tr>
 </table>
 
-### 拡張-Extend
+### Extend
 <table>
   <tr>
     <th>サムネイル</th>
@@ -257,7 +257,7 @@
   </tr>
 </table>
 
-## ステート-State
+## State
 <table>
   <tr>
     <th>サムネイル</th>

@@ -1,7 +1,7 @@
 # UI (4_UI)
 UIプラグイン
  
-## BattleUI
+## 戦闘UI (BattleUI)
 <table>
   <tr>
     <th>サムネイル</th>
@@ -29,7 +29,7 @@ UIプラグイン
   </tr>
 </table>
 
-## EquipUI
+## 装備UI (EquipUI)
 <table>
   <tr>
     <th>サムネイル</th>
@@ -41,7 +41,7 @@ UIプラグイン
   </tr>
 </table>
 
-## EventUI
+## イベントUI (EventUI)
 <table>
   <tr>
     <th>サムネイル</th>
@@ -57,7 +57,7 @@ UIプラグイン
   </tr>
 </table>
 
-## MapUI
+## マップUI (MapUI)
 <table>
   <tr>
     <th>サムネイル</th>
@@ -69,7 +69,7 @@ UIプラグイン
   </tr>
 </table>
 
-## MenuUI
+## メニューUI (MenuUI)
 <table>
   <tr>
     <th>サムネイル</th>
@@ -85,7 +85,7 @@ UIプラグイン
   </tr>
 </table>
 
-## OptionUI
+## オプションUI (OptionUI)
 <table>
   <tr>
     <th>サムネイル</th>
@@ -109,7 +109,7 @@ UIプラグイン
   </tr>
 </table>
 
-## ShopUI
+## ショップUI (ShopUI)
 <table>
   <tr>
     <th>サムネイル</th>
@@ -121,7 +121,7 @@ UIプラグイン
   </tr>
 </table>
 
-## TitleUI
+## タイトルUI (TitleUI)
 <table>
   <tr>
     <th>サムネイル</th>

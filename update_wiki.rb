@@ -131,7 +131,7 @@ class UpdateWiki
         sharp = '#' * (base_sharp + depth)
         second_dir = File.basename(dir_path)
 
-        lines << "#{sharp} #{second_dir}"
+        lines << "#{sharp} #{SUB_DIR_NAME[second_dir] || SUB_DIR_NAME[second_dir.capitalize]} (#{second_dir})"
 
         files = Dir.glob(File.join(dir_path, '*.js')).sort
         if files.any?
@@ -323,10 +323,7 @@ https://opensource.org/licenses/mit-license.php
 
   def create_sub_dir_link(dir, first_dir)
     dir_name = "#{SUB_DIR_NAME[dir] || SUB_DIR_NAME[dir.capitalize]}"
-    # [デバッグ (Debug)](1_Core#デバッグ-debug)
-    # "[#{dir_name} (#{dir})](#{first_dir}##{dir_name}-#{dir.downcase})"
-
-    "[#{dir_name} (#{dir})](#{first_dir}##{dir.downcase})"
+    "[#{dir_name} (#{dir})](#{first_dir}##{dir_name}-#{dir.downcase})"
   end
 
   def create_table_link

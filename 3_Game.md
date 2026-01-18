@@ -29,7 +29,7 @@
   </tr>
   <tr>
     <td></td>
-    <td><strong>守護 Ver1.0.0(2025/10/4)</strong><br><br>身代わりをシャドバの守護相当の機能に変更します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Battle/Card/ChangeProtection.js">ダウンロード(ChangeProtection.js)</a></td>
+    <td><strong>守護 Ver1.0.1(2026/1/18)</strong><br><br>身代わりをシャドバの守護相当の機能に変更します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Battle/Card/ChangeProtection.js">ダウンロード(ChangeProtection.js)</a></td>
   </tr>
   <tr>
     <td></td>
@@ -249,11 +249,11 @@
   </tr>
   <tr>
     <td></td>
-    <td><strong>プレスキル Ver1.0.4(2026/1/13)</strong><br><br>スキル使用前に複数の準備スキルを発動する機能を提供します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Skill/Extend/PreSkills.js">ダウンロード(PreSkills.js)</a></td>
+    <td><strong>プレスキル Ver1.0.5(2026/1/18)</strong><br><br>スキル使用前に複数の準備スキルを発動する機能を提供します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Skill/Extend/PreSkills.js">ダウンロード(PreSkills.js)</a></td>
   </tr>
   <tr>
     <td></td>
-    <td><strong>サブスキル Ver1.0.4(2026/1/13)</strong><br><br>スキル使用後に追加で複数のスキルを発動する機能を提供します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Skill/Extend/SubSkills.js">ダウンロード(SubSkills.js)</a></td>
+    <td><strong>サブスキル Ver1.0.5(2026/1/18)</strong><br><br>スキル使用後に追加で複数のスキルを発動する機能を提供します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Skill/Extend/SubSkills.js">ダウンロード(SubSkills.js)</a></td>
   </tr>
 </table>
 
@@ -269,7 +269,7 @@
   </tr>
   <tr>
     <td></td>
-    <td><strong>メンバーステート Ver1.0.0(2025/1/1)</strong><br><br>メンバーの人数ごとに効果を発揮するメンバーステートを作成します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/State/MemberState.js">ダウンロード(MemberState.js)</a></td>
+    <td><strong>メンバーステート Ver1.0.1(2026/1/18)</strong><br><br>メンバーの人数ごとに効果を発揮するメンバーステートを作成します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/State/MemberState.js">ダウンロード(MemberState.js)</a></td>
   </tr>
 </table>
 

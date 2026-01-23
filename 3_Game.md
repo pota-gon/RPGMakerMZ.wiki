@@ -197,7 +197,7 @@
   </tr>
   <tr>
     <td><img src="https://raw.githubusercontent.com/wiki/pota-gon/RPGMakerMZ/images/Thumbnail/GenerateWorld.png" width=360px></td>
-    <td><strong>ワールド自動生成 Ver0.7.0(2026/1/23)</strong><br><br>ワールドを自動生成します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Map/GenerateWorld.js">ダウンロード(GenerateWorld.js)</a> | <a href="GenerateWorld">マニュアル</a></td>
+    <td><strong>ワールド自動生成 Ver0.7.1(2026/1/23)</strong><br><br>ワールドを自動生成します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Map/GenerateWorld.js">ダウンロード(GenerateWorld.js)</a> | <a href="GenerateWorld">マニュアル</a></td>
   </tr>
 </table>
 
@@ -225,7 +225,7 @@
   </tr>
   <tr>
     <td></td>
-    <td><strong>クリティカルスキル Ver1.0.0(2025/1/1)</strong><br><br>会心率を指定できるスキルを作成します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Skill/Add/CriticalSkill.js">ダウンロード(CriticalSkill.js)</a></td>
+    <td><strong>クリティカルスキル Ver1.1.0(2026/1/23)</strong><br><br>会心率を指定できるスキルを作成します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Skill/Add/CriticalSkill.js">ダウンロード(CriticalSkill.js)</a></td>
   </tr>
   <tr>
     <td></td>

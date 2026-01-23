@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/wiki/pota-gon/RPGMakerMZ/images/Thumbnail/GenerateWorld.png" width=50%>
 
-# ワールド自動生成 Ver0.7.0(2026/1/23)
+# ワールド自動生成 Ver0.7.1(2026/1/23)
 [ダウンロード(GenerateWorld.js)](https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Map/GenerateWorld.js)
 
 ## 概要

@@ -197,7 +197,7 @@
   </tr>
   <tr>
     <td><img src="https://raw.githubusercontent.com/wiki/pota-gon/RPGMakerMZ/images/Thumbnail/GenerateWorld.png" width=360px></td>
-    <td><strong>ワールド自動生成 Ver0.6.9(2026/1/22)</strong><br><br>ワールドを自動生成します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Map/GenerateWorld.js">ダウンロード(GenerateWorld.js)</a> | <a href="GenerateWorld">マニュアル</a></td>
+    <td><strong>ワールド自動生成 Ver0.7.0(2026/1/23)</strong><br><br>ワールドを自動生成します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Map/GenerateWorld.js">ダウンロード(GenerateWorld.js)</a> | <a href="GenerateWorld">マニュアル</a></td>
   </tr>
 </table>
 

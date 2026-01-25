@@ -33,7 +33,7 @@
   </tr>
   <tr>
     <td></td>
-    <td><strong>戦闘中ポイント増加 Ver1.0.1(2026/1/10)</strong><br><br>ターンごとにMPかTPの最大値を上昇する機能を導入します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Battle/Card/IncreasePointBattle.js">ダウンロード(IncreasePointBattle.js)</a></td>
+    <td><strong>戦闘中ポイント増加 Ver1.0.2(2026/1/25)</strong><br><br>ターンごとにMPかTPの最大値を上昇する機能を導入します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Battle/Card/IncreasePointBattle.js">ダウンロード(IncreasePointBattle.js)</a></td>
   </tr>
   <tr>
     <td></td>
@@ -197,7 +197,7 @@
   </tr>
   <tr>
     <td><img src="https://raw.githubusercontent.com/wiki/pota-gon/RPGMakerMZ/images/Thumbnail/GenerateWorld.png" width=360px></td>
-    <td><strong>ワールド自動生成 Ver0.7.3(2026/1/24)</strong><br><br>ワールドを自動生成します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Map/GenerateWorld.js">ダウンロード(GenerateWorld.js)</a> | <a href="GenerateWorld">マニュアル</a></td>
+    <td><strong>ワールド自動生成 Ver0.7.4(2026/1/25)</strong><br><br>ワールドを自動生成します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Map/GenerateWorld.js">ダウンロード(GenerateWorld.js)</a> | <a href="GenerateWorld">マニュアル</a></td>
   </tr>
 </table>
 
@@ -249,11 +249,11 @@
   </tr>
   <tr>
     <td></td>
-    <td><strong>プレスキル Ver1.0.5(2026/1/18)</strong><br><br>スキル使用前に複数の準備スキルを発動する機能を提供します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Skill/Extend/PreSkills.js">ダウンロード(PreSkills.js)</a></td>
+    <td><strong>プレスキル Ver1.1.0(2026/1/25)</strong><br><br>スキル使用前に複数の準備スキルを発動する機能を提供します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Skill/Extend/PreSkills.js">ダウンロード(PreSkills.js)</a></td>
   </tr>
   <tr>
     <td></td>
-    <td><strong>サブスキル Ver1.0.5(2026/1/18)</strong><br><br>スキル使用後に追加で複数のスキルを発動する機能を提供します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Skill/Extend/SubSkills.js">ダウンロード(SubSkills.js)</a></td>
+    <td><strong>サブスキル Ver1.1.0(2026/1/25)</strong><br><br>スキル使用後に追加で複数のスキルを発動する機能を提供します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Skill/Extend/SubSkills.js">ダウンロード(SubSkills.js)</a></td>
   </tr>
 </table>
 

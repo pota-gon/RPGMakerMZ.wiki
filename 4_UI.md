@@ -65,7 +65,7 @@ UIプラグイン
   </tr>
   <tr>
     <td><img src="https://raw.githubusercontent.com/wiki/pota-gon/RPGMakerMZ/images/Thumbnail/FastTravel.png" width=360px></td>
-    <td><strong>ファストトラベル Ver1.0.5(2025/12/28)</strong><br><br>ファストトラベルを簡単に実装します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/4_UI/MapUI/FastTravel.js">ダウンロード(FastTravel.js)</a></td>
+    <td><strong>ファストトラベル Ver1.0.6(2026/1/26)</strong><br><br>ファストトラベルを簡単に実装します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/4_UI/MapUI/FastTravel.js">ダウンロード(FastTravel.js)</a></td>
   </tr>
 </table>
 

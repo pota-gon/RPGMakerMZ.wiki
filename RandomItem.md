@@ -1,4 +1,4 @@
-# ランダムアイテム入手 Ver2.0.2(2025/12/17)
+# ランダムアイテム入手 Ver2.0.3(2026/2/8)
 [ダウンロード(RandomItem.js)](https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/2_System/RandomItem.js)
 
 # 使い方

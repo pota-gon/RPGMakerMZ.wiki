@@ -17,7 +17,7 @@
   </tr>
   <tr>
     <td><img src="https://raw.githubusercontent.com/wiki/pota-gon/RPGMakerMZ/images/Thumbnail/Tp.png" width=360px></td>
-    <td><strong>TP Ver1.0.2(2023/12/9)</strong><br><br>TPの設定を変更します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Battle/Tp.js">ダウンロード(Tp.js)</a></td>
+    <td><strong>TP Ver1.0.3(2026/2/8)</strong><br><br>TPの設定を変更します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Battle/Tp.js">ダウンロード(Tp.js)</a></td>
   </tr>
 </table>
 
@@ -53,7 +53,7 @@
   </tr>
   <tr>
     <td><img src="https://raw.githubusercontent.com/wiki/pota-gon/RPGMakerMZ/images/Thumbnail/EnemyLevel.png" width=360px></td>
-    <td><strong>敵キャラレベル追加 Ver1.0.0(2025/10/19)</strong><br><br>敵キャラにレベルの概念を追加し、レベルに応じて能力値、経験値<br>所持金、ドロップアイテム、行動パターンを動的に変更できます<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Battle/Enemy/EnemyLevel.js">ダウンロード(EnemyLevel.js)</a> | <a href="EnemyLevel">マニュアル</a></td>
+    <td><strong>敵キャラレベル追加 Ver1.0.1(2026/2/8)</strong><br><br>敵キャラにレベルの概念を追加し、レベルに応じて能力値、経験値<br>所持金、ドロップアイテム、行動パターンを動的に変更できます<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Battle/Enemy/EnemyLevel.js">ダウンロード(EnemyLevel.js)</a> | <a href="EnemyLevel">マニュアル</a></td>
   </tr>
   <tr>
     <td></td>
@@ -77,7 +77,7 @@
   </tr>
   <tr>
     <td></td>
-    <td><strong>敗北経験値 Ver1.0.1(2025/7/22)</strong><br><br>敗北時に通常の経験値の半分を獲得できるようにします<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Battle/Exp/LoseExp.js">ダウンロード(LoseExp.js)</a></td>
+    <td><strong>敗北経験値 Ver1.0.2(2026/2/8)</strong><br><br>敗北時に通常の経験値の半分を獲得できるようにします<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Battle/Exp/LoseExp.js">ダウンロード(LoseExp.js)</a></td>
   </tr>
 </table>
 
@@ -225,7 +225,7 @@
   </tr>
   <tr>
     <td></td>
-    <td><strong>クリティカルスキル Ver1.1.0(2026/1/23)</strong><br><br>会心率を指定できるスキルを作成します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Skill/Add/CriticalSkill.js">ダウンロード(CriticalSkill.js)</a></td>
+    <td><strong>クリティカルスキル Ver1.1.1(2026/2/8)</strong><br><br>会心率を指定できるスキルを作成します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Skill/Add/CriticalSkill.js">ダウンロード(CriticalSkill.js)</a></td>
   </tr>
   <tr>
     <td></td>
@@ -249,11 +249,11 @@
   </tr>
   <tr>
     <td></td>
-    <td><strong>プレスキル Ver1.1.1(2026/1/26)</strong><br><br>スキル使用前に複数の準備スキルを発動する機能を提供します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Skill/Extend/PreSkills.js">ダウンロード(PreSkills.js)</a></td>
+    <td><strong>プレスキル Ver1.1.2(2026/2/8)</strong><br><br>スキル使用前に複数の準備スキルを発動する機能を提供します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Skill/Extend/PreSkills.js">ダウンロード(PreSkills.js)</a></td>
   </tr>
   <tr>
     <td></td>
-    <td><strong>サブスキル Ver1.1.1(2026/1/26)</strong><br><br>スキル使用後に追加で複数のスキルを発動する機能を提供します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Skill/Extend/SubSkills.js">ダウンロード(SubSkills.js)</a></td>
+    <td><strong>サブスキル Ver1.1.2(2026/2/8)</strong><br><br>スキル使用後に追加で複数のスキルを発動する機能を提供します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Skill/Extend/SubSkills.js">ダウンロード(SubSkills.js)</a></td>
   </tr>
 </table>
 

@@ -117,7 +117,7 @@ UIプラグイン
   </tr>
   <tr>
     <td><img src="https://raw.githubusercontent.com/wiki/pota-gon/RPGMakerMZ/images/Thumbnail/CreateShop.png" width=360px></td>
-    <td><strong>合成屋 Ver1.0.0(2025/10/19)</strong><br><br>アイテムを合成して新しいアイテムを作成する「合成屋」の機能を追加します<br>プラグインコマンドやメニューから合成屋を呼び出すことができます<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/4_UI/ShopUI/CreateShop.js">ダウンロード(CreateShop.js)</a></td>
+    <td><strong>合成屋 Ver1.0.1(2026/2/8)</strong><br><br>アイテムを合成して新しいアイテムを作成する「合成屋」の機能を追加します<br>プラグインコマンドやメニューから合成屋を呼び出すことができます<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/4_UI/ShopUI/CreateShop.js">ダウンロード(CreateShop.js)</a></td>
   </tr>
 </table>
 

@@ -20,7 +20,7 @@
   </tr>
   <tr>
     <td></td>
-    <td><strong>ランダムアイテム入手 Ver2.0.2(2025/12/17)</strong><br><br>プラグインコマンド指定したアイテムの中からランダムにアイテムを入手します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/2_System/RandomItem.js">ダウンロード(RandomItem.js)</a> | <a href="RandomItem">マニュアル</a></td>
+    <td><strong>ランダムアイテム入手 Ver2.0.3(2026/2/8)</strong><br><br>プラグインコマンド指定したアイテムの中からランダムにアイテムを入手します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/2_System/RandomItem.js">ダウンロード(RandomItem.js)</a> | <a href="RandomItem">マニュアル</a></td>
   </tr>
 </table>
 

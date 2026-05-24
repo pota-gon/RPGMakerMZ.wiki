@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/wiki/pota-gon/RPGMakerMZ/images/EnemyLevel/EnemyLevel.png" width=50%>
 
-# 敵キャラレベル追加 Ver1.0.1(2026/2/8)
+# 敵キャラレベル追加 Ver1.0.2(2026/5/24)
 [ダウンロード(EnemyLevel.js)](https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Battle/Enemy/EnemyLevel.js)
 
 ## 概要

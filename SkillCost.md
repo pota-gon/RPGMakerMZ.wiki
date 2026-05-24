@@ -1,4 +1,4 @@
-# スキルコスト Ver1.0.1(2026/1/21)
+# スキルコスト Ver1.0.2(2026/5/24)
 [ダウンロード(SkillCost.js)](https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Skill/SkillCost.js)
 
 ## 概要

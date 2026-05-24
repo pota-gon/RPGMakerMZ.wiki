@@ -53,7 +53,7 @@
   </tr>
   <tr>
     <td><img src="https://raw.githubusercontent.com/wiki/pota-gon/RPGMakerMZ/images/Thumbnail/EnemyLevel.png" width=360px></td>
-    <td><strong>敵キャラレベル追加 Ver1.0.1(2026/2/8)</strong><br><br>敵キャラにレベルの概念を追加し、レベルに応じて能力値、経験値<br>所持金、ドロップアイテム、行動パターンを動的に変更できます<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Battle/Enemy/EnemyLevel.js">ダウンロード(EnemyLevel.js)</a> | <a href="EnemyLevel">マニュアル</a></td>
+    <td><strong>敵キャラレベル追加 Ver1.0.2(2026/5/24)</strong><br><br>敵キャラにレベルの概念を追加し、レベルに応じて能力値、経験値<br>所持金、ドロップアイテム、行動パターンを動的に変更できます<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Battle/Enemy/EnemyLevel.js">ダウンロード(EnemyLevel.js)</a> | <a href="EnemyLevel">マニュアル</a></td>
   </tr>
   <tr>
     <td></td>
@@ -197,7 +197,11 @@
   </tr>
   <tr>
     <td><img src="https://raw.githubusercontent.com/wiki/pota-gon/RPGMakerMZ/images/Thumbnail/GenerateWorld.png" width=360px></td>
-    <td><strong>ワールド自動生成 Ver0.7.4(2026/1/25)</strong><br><br>ワールドを自動生成します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Map/GenerateWorld.js">ダウンロード(GenerateWorld.js)</a> | <a href="GenerateWorld">マニュアル</a></td>
+    <td><strong>ワールド自動生成 Ver0.7.5(2026/5/24)</strong><br><br>ワールドを自動生成します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Map/GenerateWorld.js">ダウンロード(GenerateWorld.js)</a> | <a href="GenerateWorld">マニュアル</a></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td><strong>リージョン別敵出現歩数変更 Ver1.0.0(2026/2/11)</strong><br><br>リージョンごとに敵出現歩数を変更できるようにします。<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Map/RegionEncounterSteps.js">ダウンロード(RegionEncounterSteps.js)</a></td>
   </tr>
 </table>
 
@@ -209,7 +213,7 @@
   </tr>
   <tr>
     <td></td>
-    <td><strong>スキルコスト Ver1.0.1(2026/1/21)</strong><br><br>スキルやアイテムに様々なコスト消費機能を追加するプラグインです。<br>HP、MP、TP、所持金、アイテムなど多様なコストを設定できます。<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Skill/SkillCost.js">ダウンロード(SkillCost.js)</a> | <a href="SkillCost">マニュアル</a></td>
+    <td><strong>スキルコスト Ver1.0.2(2026/5/24)</strong><br><br>スキルやアイテムに様々なコスト消費機能を追加するプラグインです。<br>HP、MP、TP、所持金、アイテム、変数など多様なコストを設定できます。<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/3_Game/Skill/SkillCost.js">ダウンロード(SkillCost.js)</a> | <a href="SkillCost">マニュアル</a></td>
   </tr>
   <tr>
     <td><img src="https://raw.githubusercontent.com/wiki/pota-gon/RPGMakerMZ/images/Thumbnail/SummonBattler.png" width=360px></td>

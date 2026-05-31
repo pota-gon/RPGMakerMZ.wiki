@@ -136,7 +136,7 @@
   </tr>
   <tr>
     <td></td>
-    <td><strong>名前データベース Ver1.0.5(2026/1/26)</strong><br><br>データベースの様々な項目を、IDではなく「名前」で指定できるようにします<br>これにより、データベースの項目を並び替えたり、追加・削除したりしても<br>設定をやり直す手間が省けます<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/2_System/Name/NameDatabase.js">ダウンロード(NameDatabase.js)</a></td>
+    <td><strong>名前データベース Ver1.0.6(2026/5/31)</strong><br><br>データベースの様々な項目を、IDではなく「名前」で指定できるようにします<br>これにより、データベースの項目を並び替えたり、追加・削除したりしても<br>設定をやり直す手間が省けます<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/2_System/Name/NameDatabase.js">ダウンロード(NameDatabase.js)</a></td>
   </tr>
   <tr>
     <td><img src="https://raw.githubusercontent.com/wiki/pota-gon/RPGMakerMZ/images/Thumbnail/NameGetItem.png" width=360px></td>

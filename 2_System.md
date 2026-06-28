@@ -100,7 +100,7 @@
   </tr>
   <tr>
     <td><img src="https://raw.githubusercontent.com/wiki/pota-gon/RPGMakerMZ/images/Thumbnail/MaxLevel.png" width=360px></td>
-    <td><strong>レベル上限突破 Ver1.0.0(2025/10/19)</strong><br><br>レベルの上限を変更します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/2_System/Max/MaxLevel.js">ダウンロード(MaxLevel.js)</a></td>
+    <td><strong>レベル上限突破 Ver1.0.1(2026/6/28)</strong><br><br>レベルの上限を変更します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/2_System/Max/MaxLevel.js">ダウンロード(MaxLevel.js)</a></td>
   </tr>
   <tr>
     <td></td>
@@ -144,7 +144,7 @@
   </tr>
   <tr>
     <td><img src="https://raw.githubusercontent.com/wiki/pota-gon/RPGMakerMZ/images/Thumbnail/NameShop.png" width=360px></td>
-    <td><strong>名前ショップ Ver1.3.8(2025/1/18)</strong><br><br>名前を指定してショップの処理を呼び出します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/2_System/Name/NameShop.js">ダウンロード(NameShop.js)</a></td>
+    <td><strong>名前ショップ Ver1.3.9(2026/6/28)</strong><br><br>名前を指定してショップの処理を呼び出します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/2_System/Name/NameShop.js">ダウンロード(NameShop.js)</a></td>
   </tr>
   <tr>
     <td></td>

@@ -60,7 +60,7 @@
   </tr>
   <tr>
     <td></td>
-    <td><strong>ステート名参照制御文字 Ver1.0.2(2026/1/10)</strong><br><br>ステート名を参照する制御文字 \SS を追加します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/2_System/Ex/ExState.js">ダウンロード(ExState.js)</a></td>
+    <td><strong>ステート名参照制御文字 Ver1.0.3(2026/6/28)</strong><br><br>ステート名を参照する制御文字 \SS を追加します<br><br><a href="https://raw.githubusercontent.com/pota-gon/RPGMakerMZ/refs/heads/main/plugins/2_System/Ex/ExState.js">ダウンロード(ExState.js)</a></td>
   </tr>
 </table>
 
